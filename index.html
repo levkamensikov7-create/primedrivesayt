@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0a0a0a">
+  <meta name="description" content="Аренда автомобилей PrimeDrive в Санкт-Петербурге. Фотографии, цены за сутки и заявка на выбранные даты в Telegram.">
+  <title>PrimeDrive — аренда автомобилей в Санкт-Петербурге</title>
+  <link rel="icon" href="mark.svg">
+  <link rel="stylesheet" href="site.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+  <symbol id="diag" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+  <symbol id="cross" viewBox="0 0 24 24"><path d="M5 5l14 14m0-14L5 19"/></symbol>
+  <symbol id="paper" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M20.9 3.3c1.2-.5 2 .1 1.7 1.7l-3.1 15c-.2 1.1-.9 1.4-1.9.8L10 15.3c-.8-.6-.6-1.1.1-1.8l7.2-6.7c.5-.5.2-.7-.4-.3l-9.4 6a2 2 0 0 1-1.8.2l-4.1-1.3c-1.1-.4-1-1.1.3-1.6Z"/></symbol>
+</svg>
+<main>
+<section class="hero" id="home" aria-label="PrimeDrive">
+  <div class="visual">
+    <picture class="shot current">
+      <source media="(max-aspect-ratio: 1/1)" srcset="assets/portrait.webp">
+      <img src="assets/g30.webp" alt="Чёрный BMW 5 серии на набережной Невы" fetchpriority="high">
+    </picture>
+  </div>
+  <header>
+    <a class="brand" href="#home" aria-label="PrimeDrive, в начало"><img src="mark.svg" alt="" width="50" height="30">PrimeDrive</a>
+    <nav id="nav" aria-label="Основное меню">
+      <a href="#fleet">Автопарк</a>
+      <a href="#terms">Условия аренды</a>
+      <a href="#about">О нас</a>
+      <a href="#booking">Бронирование</a>
+    </nav>
+    <a class="contact" href="https://t.me/Graffov73" target="_blank" rel="noopener noreferrer" aria-label="Связаться в Telegram"><svg><use href="#paper"/></svg><span>Связаться</span></a>
+    <button class="menu" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24"><path d="M1 8h22M1 16h22"/></svg></button>
+  </header>
+  <div class="intro">
+    <h1>Твой город<span>.</span> Твой характер<span>.</span></h1>
+    <p>Аренда автомобилей в Санкт-Петербурге</p>
+    <a class="cta" href="#fleet">Выбрать автомобиль<svg><use href="#diag"/></svg></a>
+  </div>
+  <div class="hero-tools">
+    <button class="model" aria-haspopup="dialog"><span aria-live="polite">BMW 5 Series G30</span><svg><use href="#diag"/></svg></button>
+    <a href="#fleet" class="down" aria-label="К автопарку"><svg><use href="#arrow"/></svg></a>
+    <div class="controls">
+      <button class="circle prev" aria-label="Предыдущий автомобиль"><svg><use href="#arrow"/></svg></button>
+      <button class="circle next" aria-label="Следующий автомобиль"><svg><use href="#arrow"/></svg></button>
+    </div>
+  </div>
+</section>
+<section class="section fleet" id="fleet" aria-labelledby="fleet-heading">
+  <h2 id="fleet-heading" class="rise">Автопарк</h2>
+  <div class="models rise" role="group" aria-label="Выбор модели"></div>
+  <div class="rail rise" role="region" aria-label="Автопарк" aria-roledescription="Карусель" tabindex="0">
+    <div class="slides"></div>
+    <button class="circle prev" aria-label="Предыдущая модель"><svg><use href="#arrow"/></svg></button>
+    <button class="circle next" aria-label="Следующая модель"><svg><use href="#arrow"/></svg></button>
+  </div>
+  <div class="caption rise">
+    <div aria-live="polite"><h3></h3><div class="power"></div></div>
+    <div class="cost"></div>
+    <button class="cta reserve" aria-haspopup="dialog">Забронировать<svg><use href="#diag"/></svg></button>
+  </div>
+</section>
+<section class="section terms" id="terms">
+  <h2 class="rise">Условия аренды</h2>
+  <div class="answers rise">
+    <details open>
+      <summary>Требования к водителю</summary>
+      <p>Для BMW 5 Series G30 нужен стаж от 1 года, возраст от 20 лет. Требования для других моделей и список документов уточните у <a href="https://t.me/Graffov73" target="_blank" rel="noopener noreferrer">менеджера</a>.</p>
+    </details>
+    <details>
+      <summary>Бронирование и залог</summary>
+      <p>Выберите автомобиль и даты, укажите имя и телефон. Отправьте готовую заявку в Telegram. Уточните у менеджера доступность, итоговую стоимость и размер залога по тарифу. Заявка сама по себе не подтверждает бронь.</p>
+    </details>
+    <details>
+      <summary>Получение автомобиля</summary>
+      <p>Перед поездкой согласуйте с менеджером время и место получения и возврата автомобиля в Санкт-Петербурге.</p>
+    </details>
+  </div>
+</section>
+<section class="about" id="about">
+  <div class="pinned"><div class="scene"><img loading="lazy" decoding="async" src="assets/bmw5-1.webp" alt="BMW 5 серии у вантового моста в Петербурге на закате"></div></div>
+  <div class="story rise">
+    <h2>О PrimeDrive</h2>
+    <p>PrimeDrive — прокат автомобилей в&nbsp;Санкт-Петербурге. У нас можно арендовать седан BMW или электрический кроссовер Cadillac&nbsp;Lyriq.</p>
+    <a class="inline" href="#booking">Выбрать даты <svg><use href="#diag"/></svg></a>
+  </div>
+</section>
+<section class="section booking" id="booking">
+  <h2 class="rise">Бронирование</h2>
+  <div class="form-slot rise"></div>
+</section>
+</main>
+<footer>
+  <a class="brand" href="#home" aria-label="PrimeDrive, в начало"><img src="mark.svg" alt="" width="50" height="30">PrimeDrive</a>
+  <a class="foot-contact" href="https://t.me/Graffov73" target="_blank" rel="noopener noreferrer"><svg><use href="#paper"/></svg>Telegram @Graffov73</a>
+  <a class="circle top" href="#home" aria-label="Наверх"><svg><use href="#arrow"/></svg></a>
+  <small>© PrimeDrive, Санкт-Петербург</small>
+  <button class="info">Информация и обработка данных</button>
+</footer>
+<template id="request">
+  <form autocomplete="on">
+    <label class="wide picker">Автомобиль<select required name="car" aria-label="Автомобиль"></select></label>
+    <label>Получение<input name="start" type="date" required></label>
+    <label>Возврат<input name="end" type="date" required></label>
+    <label class="field">Имя<input name="client" type="text" placeholder="Ваше имя" autocomplete="given-name" maxlength="60" required></label>
+    <label class="field">Телефон<input name="phone" type="tel" inputmode="tel" placeholder="+7 (___) ___-__-__" autocomplete="tel" maxlength="24" required></label>
+    <div class="wide actions">
+      <button class="cta" type="submit">Продолжить в Telegram<svg><use href="#paper"/></svg></button>
+      <p>Откроется черновик с вашими данными.<br>Для заявки отправьте его менеджеру.</p>
+      <div class="fallback" hidden>
+        <textarea readonly aria-label="Текст заявки"></textarea>
+        <button type="button" class="copy">Скопировать заявку</button>
+        <a href="https://t.me/Graffov73" target="_blank" rel="noopener noreferrer">Открыть чат</a>
+      </div>
+    </div>
+  </form>
+</template>
+<dialog id="car" aria-labelledby="detail-title">
+  <button class="circle close" aria-label="Закрыть" autofocus><svg><use href="#cross"/></svg></button>
+  <div class="car-grid">
+    <div class="details">
+      <div class="large-photo">
+        <img alt="">
+        <button class="circle prev" aria-label="Предыдущее фото"><svg><use href="#arrow"/></svg></button>
+        <button class="circle next" aria-label="Следующее фото"><svg><use href="#arrow"/></svg></button>
+      </div>
+      <div class="thumbs"></div>
+      <h3 id="detail-title"></h3>
+      <p class="spec"></p>
+      <div class="power"></div>
+      <div class="cost"></div>
+    </div>
+    <div class="request"><h3>Заявка на аренду</h3><div class="form-slot"></div></div>
+  </div>
+</dialog>
+<dialog id="legal" aria-labelledby="legal-title">
+  <button class="circle close" aria-label="Закрыть" autofocus><svg><use href="#cross"/></svg></button>
+  <h3 id="legal-title">Информация об аренде</h3>
+  <p>Цены указаны за сутки. Перед бронированием уточните у менеджера действующий тариф, наличие автомобиля и условия договора. Изображения на главном экране созданы для оформления сайта. Фотографии автомобилей смотрите в каталоге.</p>
+  <h3>Данные заявки</h3>
+  <p>Сайт формирует заявку в вашем браузере и не сохраняет её на сервере. При переходе в Telegram имя, телефон, модель и даты передаются сервису в ссылке и могут остаться в истории браузера. Менеджер получит сообщение, когда вы его отправите.</p>
+  <a href="https://t.me/Graffov73" class="inline" target="_blank" rel="noopener noreferrer">Связаться с менеджером <svg><use href="#diag"/></svg></a>
+</dialog>
+</body>
+</html>
